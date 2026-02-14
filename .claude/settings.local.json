@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(gh auth status:*)",
+      "Bash(where:*)",
+      "Bash(winget install:*)",
+      "Bash(cmd.exe /c \"where gh\")",
+      "Bash(cmd.exe /c \"winget install --id GitHub.cli -e --accept-source-agreements --accept-package-agreements\")",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd Valentine''s Day website with runaway No button\n\nA fun interactive page that asks \"Will you be my Valentine?\" with a Yes\nbutton and a No button that moves away when hovered. Clicking Yes reveals\na celebration screen with pickup details.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(powershell.exe:*)",
+      "Bash(tr:*)"
+    ]
+  }
+}
